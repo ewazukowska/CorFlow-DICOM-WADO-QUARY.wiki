@@ -1,0 +1,1 @@
+Trudno tu mówić o algorytmie. Bierzemy URL i mapujemy wartości z niego do zdefiniowanych atrybutów, które potem są używane do wyszukiwania.
