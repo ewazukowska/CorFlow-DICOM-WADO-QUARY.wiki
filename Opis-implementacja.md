@@ -1,0 +1,1 @@
+Baza danych na silniku PostgreSQL, tymczasowo uruchomiona na zasobach uczelnianych. Backend systemu na platformie .NET z bibliotekami MediatR, JSONAPI.NETCORE i DICOM. Frontend w Angularze. Komunikacja za pomocą architektura REST zmodyfikowanej przez JSON:API. Zapytania do bazy danych wykonuje oddzielny serwis.
